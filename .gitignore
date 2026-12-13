@@ -1,0 +1,12 @@
+# Next.js generated files
+.next/
+out/
+build/
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
